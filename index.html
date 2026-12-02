@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Varal Inteligente</title>
+
+    <!-- Carregamento do CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>VARAL INTELIGENTE</h1>
+        <h2>PAINEL DE MONITORAMENTO</h2>
+    </header>
+
+    <main class="painel">
+
+        <!-- INDICADORES DO AMBIENTE -->
+        <div class="ambiente">
+
+            <section class="card">
+                <h3>Sensor de chuva</h3>
+                <p id="chuva">Aguardando...</p>
+            </section>
+
+            <section class="card">
+                <h3>Período</h3>
+                <p id="periodo">Aguardando...</p>
+            </section>
+
+            <section class="card">
+                <h3>LDR 1</h3>
+                <p id="ldr1">0</p>
+            </section>
+
+            <section class="card">
+                <h3>LDR 2</h3>
+                <p id="ldr2">0</p>
+            </section>
+
+        </div>
+
+        <!-- ESTADOS E ATUADORES -->
+        <div class="estados">
+
+            <section class="card">
+                <h3>Estado do varal</h3>
+                <p id="estado_varal">Aguardando...</p>
+            </section>
+
+            <section class="card">
+                <h3>Estado do aquecedor</h3>
+                <p id="estado_aquecedor">Aguardando...</p>
+            </section>
+
+            <section class="card">
+                <h3>Servo 1 - Varal</h3>
+                <p id="s1v">0°</p>
+            </section>
+
+            <section class="card">
+                <h3>Servo 2 - Sensores LDR</h3>
+                <p id="s2s">0°</p>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Carregamento do JavaScript -->
+    <script src="{{ url_for('static', filename='teste.js') }}"></script>
+
+</body>
+</html>
